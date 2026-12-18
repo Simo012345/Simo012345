@@ -21,4 +21,4 @@ Je programme des jeux en C# et en C++. Ce qui m’intéresse le plus, c’est la
 - **[F1-Jedi](https://simo012345.github.io/#f1-jedi)** · Utiliser les signaux électriques des muscles pour piloter un véhicule avec Python.
 - **[Ray tracing en C++](https://github.com/Simo012345/RayTracing)** · Étudier comment les intersections entre rayons et objets déterminent la couleur d’un pixel.
 
-J’ai aussi travaillé en assurance qualité chez **Eidos Montréal** et effectué un stage en développement backend chez **Hyundai Maroc**.
+J’ai effectué un stage en développement backend chez **Hyundai Maroc**. En 2024, j’ai participé à un playtest d’une journée chez **Eidos-Montréal**.
